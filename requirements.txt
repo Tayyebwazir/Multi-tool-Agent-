@@ -1,0 +1,20 @@
+# Core dependencies
+langchain
+langchain-community
+langchain-google-genai
+faiss-cpu
+sentence-transformers
+
+# Tools
+wikipedia
+numexpr
+
+# API and UI
+fastapi
+uvicorn
+streamlit
+pydantic
+
+# Utilities
+python-dotenv
+requests
